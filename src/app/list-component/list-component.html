@@ -1,0 +1,19 @@
+<h2>Presidents</h2>
+
+<ul>
+    <li *ngFor="let x of presidents">
+        {{x}}
+        </li>
+    </ul>
+
+    <ol>
+        @for(president of presidents; track president){
+            <li>{{president}}</li>
+        }
+        </ol>
+
+        <ul>
+        @for(president of mypresidents; track president.name){
+            <li>{{president.name}}, {{president.term}}</li>
+        }
+        </ul>
